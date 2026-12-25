@@ -5,4 +5,4 @@ User-agent: *
 Allow: /
 
 # Sitemap location
-Sitemap: https://ariasafety.in/sitemap.xml
+Sitemap: https://www.ariasafety.in/sitemap.xml
