@@ -30,9 +30,9 @@ export const primaryContacts = [
     meta: 'Durgesh Sharma · Co-Founder & CTO',
   },
   {
-    href: 'mailto:aria.safetytech@gmail.com',
+    href: 'mailto:contact@ariasafety.in',
     icon: 'email',
-    label: 'aria.safetytech@gmail.com',
+    label: 'contact@ariasafety.in',
     meta: 'Partnerships & pilot inquiries',
   },
 ];

@@ -113,10 +113,10 @@ export const TermsOfService: React.FC = () => {
             <p className="font-body-md text-body-md text-on-surface-variant leading-relaxed">
               For questions about these Terms, please contact us at{' '}
               <a
-                href="mailto:aria.safetytech@gmail.com"
+                href="mailto:contact@ariasafety.in"
                 className="text-bronze hover:underline focus:outline-none focus:ring-1 focus:ring-primary rounded"
               >
-                aria.safetytech@gmail.com
+                contact@ariasafety.in
               </a>
               .
             </p>

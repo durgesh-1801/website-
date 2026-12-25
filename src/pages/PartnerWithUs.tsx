@@ -3,7 +3,7 @@ import { Navbar } from '../components/Navbar';
 import { Footer } from '../components/Footer';
 import { Toast } from '../components/Toast';
 
-const EMAIL = 'aria.safetytech@gmail.com';
+const EMAIL = 'contact@ariasafety.in';
 
 const contacts = [
   {
